@@ -1,12 +1,25 @@
-# CSC320 – Option #1: Calculate Average Withholding
 
-Java program that calculates tax withholding from a weekly income using the specified rate brackets.
+# CSC320 – Option #1: Get Weekly Temperatures
 
-## Compile and run
+This Java application stores the days of the week and
+their average temperatures in two separate ArrayLists.
 
-```bash
-javac AverageWithholding.java
-java AverageWithholding
-```
+Users can enter a day to view its temperature or
+enter "week" to display all seven temperatures
+and the calculated weekly average.
 
-Enter the weekly income when prompted.
+## Compile and Run
+
+javac WeeklyTemperatures.java
+java WeeklyTemperatures
+
+## Program Features
+
+- Uses two separate ArrayLists.
+- Supports Monday through Sunday.
+- Calculates the weekly average.
+- Uses loops and conditional statements.
+- Accepts case-insensitive commands.
+- Validates input and limits invalid attempts.
+- Allows the user to exit with "quit".
+
